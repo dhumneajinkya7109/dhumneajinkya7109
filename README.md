@@ -5,8 +5,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ajinkyadhumne-0A66C2?style=for-the-badge)](https://linkedin.com/in/ajinkyadhumne)
 [![GitHub](https://img.shields.io/badge/GitHub-dhumneajinkya7109-181717?style=for-the-badge&logo=github)](https://github.com/dhumneajinkya7109)
-[![Email](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)]
-(mailto:dhumneajinkya@gmail.com)
+[![Email](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dhumneajinkya@gmail.com)
 
 ## 🚀 About Me
 
